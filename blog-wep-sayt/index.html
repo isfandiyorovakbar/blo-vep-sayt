@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dev Blog</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">DevBlog</div>
+
+    <ul>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- DARK MODE -->
+    <button id="themeToggle" title="Dark mode">🌙</button>
+  </nav>
+
+  <section class="hero">
+    <h1>Frontend Blog</h1>
+    <p>HTML, CSS va JavaScript bo‘yicha maqolalar</p>
+  </section>
+
+  <section id="blog" class="blog-section">
+    <h2>So‘nggi Postlar</h2>
+    <div id="blog-container"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <h2>Biz bilan bog‘laning</h2>
+
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="name" placeholder="Ismingiz" required />
+      <input type="email" id="email" placeholder="Email manzilingiz" required />
+      <textarea id="message" placeholder="Xabaringiz..." required></textarea>
+
+      <div id="formMessage" class="form-message"></div>
+
+      <button type="submit">Yuborish</button>
+    </form>
+  </section>
+
+  <div id="screenLoader" class="screen-loader hidden">
+    <div class="loader"></div>
+  </div>
+
+<div id="postModal" class="modal hidden">
+  <div class="modal-content">
+    <button id="closeModal">✕</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+
+  <footer>
+    <p>© 2026 DevBlog. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+
+</body>
+</html>
